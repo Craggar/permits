@@ -1,5 +1,8 @@
 # Permits
 
+## 1.1.12 (2026-12-02)
+- Version bump for gem dependency updates.
+
 ## 1.1.11 (2026-11-11)
 - Fix rspec for Ruby 3.4+
 - Version bump for gem dependency updates.
